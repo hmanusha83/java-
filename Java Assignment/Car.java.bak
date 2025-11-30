@@ -1,0 +1,18 @@
+class Car
+{
+String car_name ="i20";
+int car_cost=100000;
+static void add(Car C2)
+	{
+System.out.println(C2.car_name);
+System.out.println(C2.car_cost);
+}
+public static void main(String[] args)
+{
+Car C1=new Car();
+System.out.println(C1.car_name);
+System.out.println(C1.car_cost);
+add(C1);
+}
+}
+

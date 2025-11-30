@@ -1,0 +1,17 @@
+class Mobile
+{
+static String mobile_model_name="APPLE";
+static int mobile_cost=50000;
+ String mobile_colour;
+public static void main (String [] args)
+{
+sop("mobile_model_name"+ mobile_model_name);
+Mobile M1 = new Mobile();
+M1.mobile_colour= "red";
+sop(M1.mobile_colour);
+sop("mobile_cost"+ mobile_cost);
+Mobile M2 = new Mobile();
+M2.mobile_colour= "Yellow";
+sop(M2.mobile_colour);
+}
+}

@@ -1,0 +1,21 @@
+class Phonepay
+{
+ void send(String text)
+{
+System.out.println("Sending text");
+}
+ void send(int cash)
+{
+System.out.println("Sending cash");
+}
+}
+
+class Phonepay1
+{
+public static void main(String[] args)
+{
+Phonepay.send(1233);
+Phonepay.send("Hello");
+
+}
+}

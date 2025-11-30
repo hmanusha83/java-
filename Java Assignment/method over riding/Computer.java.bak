@@ -1,0 +1,25 @@
+class Computer_V1
+{
+void update()
+	{
+	System.out.println("Searching items by typing");
+	}
+}
+class Computer_V2 extends Computer_V1
+{
+	void update()
+	{
+	super.update();
+	{
+		System.out.println("Searching items by adding photos");
+}
+}
+}
+class Computer
+{
+public static void main(String[] args)
+	{
+	Computer_V2 C1= new Computer_V2();
+	C1.update();
+}
+}

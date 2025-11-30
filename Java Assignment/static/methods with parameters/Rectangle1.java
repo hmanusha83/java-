@@ -1,0 +1,15 @@
+class Rectangle1
+{
+static void area(int w,int h)
+{
+int res= w*h;
+System.out.println(res);
+}
+public static void main (String[] args)
+{
+  area(3,4);
+}
+}
+
+
+

@@ -1,0 +1,23 @@
+class Mobile
+{
+String  ;
+ int mobile_cost;
+ String mobile_colour;
+ Mobile(String a, int b, String c)
+ {
+mobile_model_name=a;
+  mobile_cost=b;
+  mobile_colour=c;
+  }
+  public static void main (String [] args)
+{
+Mobile M1 = new Mobile("APPLE",100000, "white");
+System.out.println(M1.);
+M1.mobile_colour= "red";
+System.out.println(M1.mobile_colour);
+System.out.println("mobile_cost"+ mobile_cost);
+Mobile M2 = new Mobile();
+M2.mobile_colour= "Yellow";
+System.out.println(M2.mobile_colour);
+}
+}
